@@ -7,7 +7,7 @@ describe('Login', () => {
     cy.visit(url)
   })
 
-  it('deve logar com sucesso', () => {
+  it('deve logar com sucesso - pt1', () => {
     cy.get('#user').type("soldado@gmail.com")
     cy.get('#password').type("123456")
     cy.get('#btnLogin').click()
