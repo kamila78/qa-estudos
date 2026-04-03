@@ -2,7 +2,7 @@
 
 describe('Login',() =>{
     //cenário 2
-    it('Login com sucesso',()=>{
+    it('Login com sucesso.',()=>{
         
         //abro a página de login
         cy.visit("https://automationpratice.com.br/login")    
